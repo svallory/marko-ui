@@ -43,7 +43,7 @@ jobs:
         run: bash scripts/ci/serve-docs.sh
       - name: Lighthouse a11y on component docs pages
         id: lhci_a11y
-        uses: treosh/lighthouse-ci-action@3e7e23fb74242897f95c0ba9cabad3d0227b9b18 # v12
+        uses: treosh/lighthouse-ci-action@f7e634c1119b73c70851271c2182a2be93d762a1 # v13.8.0
         with:
           urls: |
             http://localhost:3000/docs/components/accordion
@@ -60,7 +60,7 @@ jobs:
           artifactName: lighthouse-results-a11y
           temporaryPublicStorage: true
       - name: Lighthouse 100 on bare component pages (Desktop)
-        uses: treosh/lighthouse-ci-action@3e7e23fb74242897f95c0ba9cabad3d0227b9b18 # v12
+        uses: treosh/lighthouse-ci-action@f7e634c1119b73c70851271c2182a2be93d762a1 # v13.8.0
         with:
           urls: |
             http://localhost:3000/bare/accordion
@@ -83,7 +83,7 @@ jobs:
           artifactName: lighthouse-results-bare-desktop
           temporaryPublicStorage: true
       - name: Lighthouse 100 on bare component pages (Mobile)
-        uses: treosh/lighthouse-ci-action@3e7e23fb74242897f95c0ba9cabad3d0227b9b18 # v12
+        uses: treosh/lighthouse-ci-action@f7e634c1119b73c70851271c2182a2be93d762a1 # v13.8.0
         with:
           urls: |
             http://localhost:3000/bare/accordion
